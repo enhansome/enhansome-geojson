@@ -4,7 +4,7 @@ GeoJSON utilities that will make your life easier.
 
 ### operations
 
-* [turf](https://github.com/Turfjs/turf) ⭐ 10,552 | 🐛 303 | 🌐 TypeScript | 📅 2026-11-17: collection of functions for spatial operations and analysi
+* [turf](https://github.com/Turfjs/turf) ⭐ 10,553 | 🐛 303 | 🌐 TypeScript | 📅 2026-11-17: collection of functions for spatial operations and analysi
 * [geojson-js-utils](https://github.com/maxogden/geojson-js-utils) ⭐ 400 | 🐛 18 | 🌐 JavaScript | 📅 2016-11-29: JavaScript helper functions for manipulating GeoJSON
 * [geojson-merge](https://github.com/mapbox/geojson-merge) ⭐ 245 | 🐛 14 | 🌐 JavaScript | 📅 2026-11-09: Merge multiple GeoJSON files into one FeatureCollection.
 * [simplify-geojson](https://github.com/maxogden/simplify-geojson) ⭐ 182 | 🐛 4 | 🌐 JavaScript | 📅 2022-04-12: apply the ramer-douglas-peucker line simplification to geojson features or feature collections in JS or on the CLI
@@ -96,7 +96,7 @@ GeoJSON utilities that will make your life easier.
   * [csv2geojson](https://github.com/mapbox/csv2geojson) ⭐ 372 | 🐛 17 | 🌐 JavaScript | 📅 2026-06-29: convert CSV to geojson
   * [geojson2dsv](https://github.com/tmcw/geojson2dsv) ⭐ 8 | 🐛 1 | 🌐 JavaScript | 📅 2017-05-03: convert geojson to CSV and TSV
 * [ogr2ogr](http://www.gdal.org/ogr2ogr.html): convert anything to anything
-  * [fiona](https://github.com/toblerity/fiona) ⭐ 1,250 | 🐛 57 | 🌐 Python | 📅 2026-11-03: nice python interface on top of ogr
+  * [fiona](https://github.com/toblerity/fiona) ⭐ 1,250 | 🐛 58 | 🌐 Python | 📅 2026-11-03: nice python interface on top of ogr
 * [shp2json](https://github.com/substack/shp2json): convert shapefile zip archives to streaming GeoJSON
 * **SVG**
   * [geojson2svg](https://github.com/gagan-bansal/geojson2svg) ⭐ 250 | 🐛 0 | 🌐 JavaScript | 📅 2026-05-26: Converts GeoJSON to SVG string given SVG view port size and maps extent.
@@ -122,7 +122,7 @@ GeoJSON utilities that will make your life easier.
 * [world-atlas](https://github.com/topojson/world-atlas) ⚠️ Archived: customizable simplified versions of natural earth data
 * [us-atlas](https://github.com/topojson/us-atlas) ⭐ 935 | 🐛 9 | 🌐 Shell | 📅 2024-01-02: geojson & topojson for United States features
 * [historical-basemaps](https://github.com/aourednik/historical-basemaps) ⭐ 896 | 🐛 32 | 🌐 JavaScript | 📅 2026-11-02: Collection of georeferenced boundaries of world countries and cultural regions for use in mapping historical data on the world scale.
-* [france-geojson](https://github.com/gregoiredavid/france-geojson) ⭐ 844 | 🐛 17 | 📅 2022-12-02: Outlines of regions, departments, arrondissements, cantons and communes of France (mainland and overseas departments) in GeoJSON format
+* [france-geojson](https://github.com/gregoiredavid/france-geojson) ⭐ 845 | 🐛 17 | 📅 2022-12-02: Outlines of regions, departments, arrondissements, cantons and communes of France (mainland and overseas departments) in GeoJSON format
 * [country-levels](https://github.com/hyperknot/country-levels-export) ⭐ 31 | 🐛 0 | 📅 2020-05-07 Full planet GeoJSON extracts, based on ISO and FIPS codes.
 * [openflights-geojson](https://github.com/tmcw/openflights-geojson) ⭐ 28 | 🐛 0 | 🌐 JavaScript | 📅 2017-04-10: [openflights](http://openflights.org/) airports & airplane routes
 * [strava-geojson](https://github.com/tmcw/strava-geojson) ⭐ 27 | 🐛 0 | 🌐 JavaScript | 📅 2019-05-08: export *all* strava data to geojson, in node & [on the web](http://www.macwright.org/strava-geojson/)
@@ -140,7 +140,7 @@ GeoJSON utilities that will make your life easier.
 
 ### serialization
 
-* [python-geojson](https://github.com/frewsxcv/python-geojson) ⭐ 1,000 | 🐛 31 | 🌐 Python | 📅 2026-11-11: serialize geojson to/from python datatypes
+* [python-geojson](https://github.com/frewsxcv/python-geojson) ⭐ 1,000 | 🐛 32 | 🌐 Python | 📅 2026-11-11: serialize geojson to/from python datatypes
 * [mapbox-java](https://github.com/mapbox/mapbox-java) ⭐ 438 | 🐛 84 | 🌐 Java | 📅 2026-10-15: serialize GeoJSON to and from Java datatypes (based on [Gson](https://github.com/google/gson) ⭐ 24,236 | 🐛 331 | 🌐 Java | 📅 2026-11-22)
 * [rust-geojson](https://github.com/georust/rust-geojson) ⭐ 350 | 🐛 23 | 🌐 Rust | 📅 2026-11-18: serialize geojson to/from rust datatypes
 * [geojson-jackson](https://github.com/opendatalab-de/geojson-jackson) ⭐ 277 | 🐛 25 | 🌐 Java | 📅 2025-12-11: serialize GeoJSON to and from Java datatypes (based on [Jackson](http://wiki.fasterxml.com/JacksonHome))
@@ -162,4 +162,4 @@ To the extent possible under law, [Tom MacWright](http://www.macwright.org) has 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-22._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-23._

@@ -19,7 +19,7 @@
             "open_issues": 303,
             "owner": "Turfjs",
             "repo": "turf",
-            "stars": 10552,
+            "stars": 10553,
             "topics": [
               "algorithm",
               "computational-geometry",
@@ -1335,7 +1335,7 @@
                 "language": "Python",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-11-03T14:26:18Z",
-                "open_issues": 57,
+                "open_issues": 58,
                 "owner": "Toblerity",
                 "repo": "Fiona",
                 "stars": 1250,
@@ -1799,7 +1799,7 @@
             "open_issues": 17,
             "owner": "gregoiredavid",
             "repo": "france-geojson",
-            "stars": 844,
+            "stars": 845,
             "topics": [
               "france",
               "geojson"
@@ -2001,7 +2001,7 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-11T04:19:42Z",
-            "open_issues": 31,
+            "open_issues": 32,
             "owner": "jazzband",
             "repo": "geojson",
             "stars": 1000,
@@ -2144,7 +2144,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T02:41:10.922Z",
+    "last_updated": "2026-11-23T03:15:02.442Z",
     "original_repository_info": {
       "archived": false,
       "description": "GeoJSON utilities that will make your life easier.",
@@ -2156,7 +2156,7 @@
       "open_issues": 1,
       "owner": "tmcw",
       "repo": "awesome-geojson",
-      "stars": 2557,
+      "stars": 2558,
       "topics": [
         "awesome",
         "awesome-list",
