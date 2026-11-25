@@ -19,7 +19,7 @@
             "open_issues": 303,
             "owner": "Turfjs",
             "repo": "turf",
-            "stars": 10554,
+            "stars": 10555,
             "topics": [
               "algorithm",
               "computational-geometry",
@@ -934,7 +934,7 @@
             "open_issues": 16,
             "owner": "topojson",
             "repo": "topojson",
-            "stars": 4905,
+            "stars": 4904,
             "topics": []
           },
           "first_seen": "2026-08-28T06:23:03.168Z"
@@ -1338,7 +1338,7 @@
                 "open_issues": 57,
                 "owner": "Toblerity",
                 "repo": "Fiona",
-                "stars": 1250,
+                "stars": 1251,
                 "topics": [
                   "cli",
                   "cython",
@@ -1763,7 +1763,7 @@
             "language": "JavaScript",
             "license": "GPL-3.0",
             "last_commit": "2026-11-02T22:38:52Z",
-            "open_issues": 32,
+            "open_issues": 33,
             "owner": "aourednik",
             "repo": "historical-basemaps",
             "stars": 898,
@@ -2004,7 +2004,7 @@
             "open_issues": 32,
             "owner": "jazzband",
             "repo": "geojson",
-            "stars": 1000,
+            "stars": 1001,
             "topics": [
               "geojson",
               "python"
@@ -2144,7 +2144,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-24T06:30:14.727Z",
+    "last_updated": "2026-11-25T05:03:52.455Z",
     "original_repository_info": {
       "archived": false,
       "description": "GeoJSON utilities that will make your life easier.",
