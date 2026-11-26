@@ -15,11 +15,11 @@
             "id": 13301038,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-17T15:33:06Z",
-            "open_issues": 303,
+            "last_commit": "2026-11-25T10:23:55Z",
+            "open_issues": 305,
             "owner": "Turfjs",
             "repo": "turf",
-            "stars": 10555,
+            "stars": 10556,
             "topics": [
               "algorithm",
               "computational-geometry",
@@ -934,7 +934,7 @@
             "open_issues": 16,
             "owner": "topojson",
             "repo": "topojson",
-            "stars": 4904,
+            "stars": 4903,
             "topics": []
           },
           "first_seen": "2026-08-28T06:23:03.168Z"
@@ -1745,7 +1745,7 @@
             "open_issues": 9,
             "owner": "topojson",
             "repo": "us-atlas",
-            "stars": 936,
+            "stars": 935,
             "topics": []
           },
           "first_seen": "2026-08-28T06:23:03.168Z"
@@ -2001,7 +2001,7 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-11T04:19:42Z",
-            "open_issues": 32,
+            "open_issues": 33,
             "owner": "jazzband",
             "repo": "geojson",
             "stars": 1001,
@@ -2055,7 +2055,7 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-18T06:37:38Z",
-            "open_issues": 23,
+            "open_issues": 26,
             "owner": "georust",
             "repo": "geojson",
             "stars": 350,
@@ -2144,7 +2144,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T05:03:52.455Z",
+    "last_updated": "2026-11-26T04:31:12.350Z",
     "original_repository_info": {
       "archived": false,
       "description": "GeoJSON utilities that will make your life easier.",
