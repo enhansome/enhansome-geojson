@@ -19,7 +19,7 @@
             "open_issues": 305,
             "owner": "Turfjs",
             "repo": "turf",
-            "stars": 10556,
+            "stars": 10558,
             "topics": [
               "algorithm",
               "computational-geometry",
@@ -1118,7 +1118,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2025-06-07T12:26:19Z",
-            "open_issues": 7,
+            "open_issues": 8,
             "owner": "geomet",
             "repo": "geomet",
             "stars": 176,
@@ -1763,10 +1763,10 @@
             "language": "JavaScript",
             "license": "GPL-3.0",
             "last_commit": "2026-11-02T22:38:52Z",
-            "open_issues": 33,
+            "open_issues": 34,
             "owner": "aourednik",
             "repo": "historical-basemaps",
-            "stars": 898,
+            "stars": 901,
             "topics": [
               "basemap",
               "borders",
@@ -2144,7 +2144,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-26T04:31:12.350Z",
+    "last_updated": "2026-11-27T04:36:04.713Z",
     "original_repository_info": {
       "archived": false,
       "description": "GeoJSON utilities that will make your life easier.",
