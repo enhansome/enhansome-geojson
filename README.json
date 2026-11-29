@@ -16,10 +16,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-25T10:23:55Z",
-            "open_issues": 307,
+            "open_issues": 313,
             "owner": "Turfjs",
             "repo": "turf",
-            "stars": 10558,
+            "stars": 10559,
             "topics": [
               "algorithm",
               "computational-geometry",
@@ -1695,7 +1695,7 @@
             "open_issues": 16,
             "owner": "simonepri",
             "repo": "geo-maps",
-            "stars": 1358,
+            "stars": 1359,
             "topics": [
               "boundaries",
               "country",
@@ -2144,7 +2144,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:19:06.364Z",
+    "last_updated": "2026-11-29T03:20:31.205Z",
     "original_repository_info": {
       "archived": false,
       "description": "GeoJSON utilities that will make your life easier.",
