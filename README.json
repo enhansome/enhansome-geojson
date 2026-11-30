@@ -16,10 +16,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-25T10:23:55Z",
-            "open_issues": 313,
+            "open_issues": 314,
             "owner": "Turfjs",
             "repo": "turf",
-            "stars": 10559,
+            "stars": 10560,
             "topics": [
               "algorithm",
               "computational-geometry",
@@ -934,7 +934,7 @@
             "open_issues": 16,
             "owner": "topojson",
             "repo": "topojson",
-            "stars": 4903,
+            "stars": 4904,
             "topics": []
           },
           "first_seen": "2026-08-28T06:23:03.168Z"
@@ -1724,7 +1724,7 @@
             "open_issues": 12,
             "owner": "topojson",
             "repo": "world-atlas",
-            "stars": 1242,
+            "stars": 1241,
             "topics": []
           },
           "first_seen": "2026-08-28T06:23:03.168Z"
@@ -1766,7 +1766,7 @@
             "open_issues": 34,
             "owner": "aourednik",
             "repo": "historical-basemaps",
-            "stars": 901,
+            "stars": 902,
             "topics": [
               "basemap",
               "borders",
@@ -1799,7 +1799,7 @@
             "open_issues": 17,
             "owner": "gregoiredavid",
             "repo": "france-geojson",
-            "stars": 846,
+            "stars": 847,
             "topics": [
               "france",
               "geojson"
@@ -2001,7 +2001,7 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-11T04:19:42Z",
-            "open_issues": 33,
+            "open_issues": 32,
             "owner": "jazzband",
             "repo": "geojson",
             "stars": 1001,
@@ -2144,7 +2144,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:20:31.205Z",
+    "last_updated": "2026-11-30T03:46:42.858Z",
     "original_repository_info": {
       "archived": false,
       "description": "GeoJSON utilities that will make your life easier.",
